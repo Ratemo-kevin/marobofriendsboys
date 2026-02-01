@@ -3,13 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery | Marobo Friends Boys Senior School</title>
+    <title>Gallery | Marobo Friends Boys' Senior School</title>
     
     <link rel="icon" href="images/logo.jpeg" type="image/jpeg">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
     <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        .gallery-img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .gallery-img:hover {
+            transform: scale(1.05);
+            z-index: 10;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+    </style>
 </head>
 <body>
 
@@ -46,6 +62,7 @@
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Our Staff</a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="staff.html#principal">The Principal</a></li>
+                            <li><a class="dropdown-item" href="staff.html#board">School Board</a></li>
                             <li><a class="dropdown-item" href="staff.html#teaching">Teaching Staff</a></li>
                             <li><a class="dropdown-item" href="staff.html#support">Support Staff</a></li>
                         </ul>
@@ -65,9 +82,6 @@
                     <li class="nav-item"><a class="nav-link" href="index.html#downloads">Downloads</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
-                <div class="d-flex ms-lg-3">
-                    <a href="index.html#downloads" class="btn btn-primary text-nowrap">Admission Info</a>
-                </div>
             </div>
         </div>
     </nav>
@@ -75,7 +89,7 @@
     <header class="bg-primary text-white text-center py-5" style="background: linear-gradient(rgba(0, 51, 102, 0.9), rgba(0, 51, 102, 0.9)), url('images/school-bg.jpg'); background-size: cover;">
         <div class="container">
             <h1 class="display-4 fw-bold">School Gallery</h1>
-            <p class="lead">A glimpse into life at Marobo Friends Boys Senior School.</p>
+            <p class="lead">A glimpse into life at Marobo Friends Boys' Senior School.</p>
         </div>
     </header>
 
@@ -94,7 +108,7 @@
                 <div class="col"><img src="images/facility-7.jpg" class="img-fluid shadow-sm gallery-img" alt="Computer Lab"></div>
                 <div class="col"><img src="images/facility-8.jpg" class="img-fluid shadow-sm gallery-img" alt="Assembly Area"></div>
                 <div class="col"><img src="images/facility-9.jpg" class="img-fluid shadow-sm gallery-img" alt="Playground"></div>
-                <div> class="col"><img src="images/facility-10.jpg" class="img-fluid shadow-sm gallery-img" alt="Gymnasium"></div>
+                <div class="col"><img src="images/facility-10.jpg" class="img-fluid shadow-sm gallery-img" alt="Gymnasium"></div>
             </div>
         </div>
     </section>
@@ -108,7 +122,7 @@
                 <div class="col"><img src="images/grade10-1.jpg" class="img-fluid shadow-sm gallery-img" alt="Classroom Block"></div>
                 <div class="col"><img src="images/form-3.jpg" class="img-fluid shadow-sm gallery-img" alt="Form 3 Class"></div>
                 <div class="col"><img src="images/form-4.jpg" class="img-fluid shadow-sm gallery-img" alt="Form 4 Class"></div>
-            </div>
+                </div>
         </div>
     </section>
 
@@ -159,7 +173,7 @@
 
     <footer class="bg-dark text-white pt-5 pb-3">
         <div class="container text-center">
-            <p>© 2025 Marobo Friends Boys Senior School. <a href="contact.html" class="text-white">Contact Us</a></p>
+            <p>© 2025 Marobo Friends Boys' Senior School. <a href="contact.html" class="text-white">Contact Us</a></p>
         </div>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
